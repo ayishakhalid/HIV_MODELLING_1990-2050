@@ -2,11 +2,11 @@
 Ayisha Khalid  
 17 December 2026
 
-This repository contains the R code and sample data accompanying the study Global and regional estimates of people living with HIV-1 variants during 1990-2024, with projections under UNAIDS scenarios for 2025-2050: a Bayesian modelling study. The repository includes a reproducible example for East Africa and the code used for global posterior aggregation.
+This repository contains the R code and sample data accompanying the study "Global and regional estimates of people living with HIV-1 variants during 1990-2024, with projections under UNAIDS scenarios for 2025-2050: a Bayesian modelling study". The repository includes a reproducible example for East Africa and the code used for global posterior aggregation.
 
 
 ## System requirements
-- R version 4.4.1 (2024-06-14) -- "Race for Your Life"
+- R version 4.4.1 (2024-06-14) "Race for Your Life"
 - RStudio version 2024.09.0+375
 - Packages: `tidyverse`, `readxl`, `writexl`, `brms`, `posterior`, `rstan`, `ggforce`, and `scales`.
 
