@@ -2,11 +2,11 @@
 Ayisha Khalid  
 17 December 2026
 
-This repository contains the R code and sample data accompanying the study "Global and regional estimates of people living with HIV-1 variants during 1990-2024, with projections under UNAIDS scenarios for 2025-2050: a Bayesian modelling study". The repository includes a reproducible example for East Africa and the code used for global posterior aggregation.
+This repository contains the R code and sample data accompanying the study Global and regional estimates of people living with HIV-1 variants during 1990-2024, with projections under UNAIDS scenarios for 2025-2050: a Bayesian modelling study. The repository includes a reproducible example for East Africa and the code used for global posterior aggregation.
 
 
 ## System requirements
-- R version 4.4.1 (2024-06-14) "Race for Your Life"
+- R version 4.4.1 (2024-06-14) -- "Race for Your Life"
 - RStudio version 2024.09.0+375
 - Packages: `tidyverse`, `readxl`, `writexl`, `brms`, `posterior`, `rstan`, `ggforce`, and `scales`.
 
@@ -47,3 +47,8 @@ Published HIV-1 subtyping data used in this study are referenced in supplementar
 
 The global aggregation script (`code_B__global_aggregation.R`) requires the variant-specific estimates of PLHIV, saved regional ZIBB model fits and final UNAIDS scenario-specific PLHIV estimates for each of the 15 regions, which are not provided in this repository.
 
+
+## License
+
+**Code:** All R scripts in this repository (`code_A__east_africa_example.R` and `code_B__global_aggregation.R`) are released under the [MIT License](LICENSE).  
+**Sample Data:** The East Africa sample dataset is provided for reproducibility purposes under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org) license. PLHIV estimates are derived from publicly available [UNAIDS AIDSinfo](https://unaids.org) data, and published HIV-1 subtyping data are referenced in supplementary file 2 of the accompanying manuscript.
