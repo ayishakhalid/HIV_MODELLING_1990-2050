@@ -51,4 +51,4 @@ The global aggregation script (`code_B__global_aggregation.R`) requires the vari
 ## License
 
 **Code:** All R scripts in this repository (`code_A__east_africa_example.R` and `code_B__global_aggregation.R`) are released under the [MIT License](LICENSE).  
-**Sample Data:** The East Africa sample dataset is provided for reproducibility purposes under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org) license. PLHIV estimates are derived from publicly available [UNAIDS AIDSinfo](https://unaids.org) data, and published HIV-1 subtyping data are referenced in supplementary file 2 of the accompanying manuscript.
+**Sample Data:** The East Africa sample dataset is provided for reproducibility purposes under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org) license. PLHIV estimates are derived from publicly available UNAIDS AIDSInfo data, and published HIV-1 subtyping data are referenced in supplementary file 2 of the accompanying manuscript.
